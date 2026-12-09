@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "devops/ba2/01.1_pm2.md",
+                "file": "devops/ba2/01.teoria.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01.1_pm2"
+              "title": "01.teoria"
             }
           },
           {
@@ -212,7 +212,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "01.3_war.md",
+                "file": "devops/ba2/01.teoria.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -274,7 +274,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01.3_war.md",
+                "file": "devops/ba2/01.teoria.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -283,11 +283,12 @@
               "title": "Esquema"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
+    "width": 200,
     "collapsed": true
   },
   "left-ribbon": {
@@ -303,18 +304,18 @@
   },
   "active": "f72d68e312496b1a",
   "lastOpenFiles": [
-    "devops/ba2/01.8_docker.md",
+    "devops/ba2/01.2_tomcat.md",
+    "devops/ba2/01.5_maven_i_tomcat.md",
     "devops/ba2/01.teoria.md",
+    "devops/ba2/01.1_pm2.md",
+    "devops/ba2/01.8_docker.md",
     "devops/ba2/02_examen.md",
     "devops/ba2/01.3_war.md",
-    "devops/ba2/01.1_pm2.md",
     "devops/ba2",
     "devops",
     "devops/ba2/01.7_node.js.md",
     "devops/ba2/01.6_nginx.md",
-    "devops/ba2/01.5_maven_i_tomcat.md",
     "devops/ba2/01.4_maven.md",
-    "devops/ba2/01.2_tomcat.md",
     "devops/ba2/fotos/Pasted image 20261202183750.png",
     "devops/ba2/fotos",
     "Nueva carpeta",
